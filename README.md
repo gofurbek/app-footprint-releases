@@ -1,5 +1,7 @@
 # App Footprint downloads
 
+[Open the App Footprint download page](https://gofurbek.github.io/app-footprint-releases/)
+
 This repository contains **Windows binaries and release notes only**. Application source code is maintained in a separate private repository and is not published here.
 
 [Download the latest portable build](https://github.com/gofurbek/app-footprint-releases/releases)
